@@ -2,6 +2,12 @@
 
 Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/), нумерация [SemVer](https://semver.org/lang/ru/). До 1.0.0 продукт — MVP для тестирования; 1.0.0 — первый production-релиз. Каждая запись указывает версию ТЗ, которую реализует релиз, и задачи бэклога (`NAP-###`).
 
+## [Не выпущено] — ветка claude/backlog-in-repo
+
+### Бэклог в репозитории (NAP-009)
+- Бэклог перенесён со страницы в claude.ai в репозиторий: `docs/backlog.json` - источник (97 задач NAP-001 - NAP-118 со всеми полями, выгрузка 12.12.2026), `docs/BACKLOG.md` собирается из него командой `python3 ops/backlog.py`.
+- CI проверяет, что `docs/BACKLOG.md` совпадает с JSON (`ops/backlog.py --check`).
+
 ## [Не выпущено] — ветка claude/tiers
 
 ### Тарифы подписки с наборами программ (NAP-064)
