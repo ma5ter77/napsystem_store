@@ -90,7 +90,7 @@ export function Header() {
   return (
     <header className="top">
       <div className="wrap">
-        <Link href={`/${locale}`} className="brand"><BrandMark /> NAP Store</Link>
+        <Link href={`/${locale}`} className="brand" aria-label="NAP Store"><BrandMark />nap<span>store</span></Link>
         <nav className="nav" aria-label={t("nav.main")}>
           {nav.map((n) => (
             <Link key={n.href} href={n.href} aria-current={path.startsWith(n.href) ? "page" : undefined}>{n.label}</Link>
@@ -113,7 +113,7 @@ export function Header() {
               </div>
             </details>
           ) : me === null ? (
-            <Link className="btn small ghost" href={`/${locale}/login?next=${encodeURIComponent(path)}`}>{t("nav.login")}</Link>
+            <Link className="btn compact" href={`/${locale}/login?next=${encodeURIComponent(path)}`}>{t("nav.login")}</Link>
           ) : null}
           {langSwitch}
           <button ref={toggleRef} type="button" className="icon-btn menu-toggle" aria-expanded={open}

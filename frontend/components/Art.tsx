@@ -87,9 +87,9 @@ export function ProductArt({ category, hue = 30, title }: { category: string; hu
 
 export function BrandMark() {
   return (
-    <svg className="brand-mark" viewBox="0 0 30 18" aria-hidden="true">
-      <path d="M1 9 Q5 1 9 9 T17 9 T25 9 T29 9" fill="none" stroke="var(--left)" strokeWidth="2.2" />
-      <path d="M1 9 Q5.6 17 10 9 T19 9 T28 9" fill="none" stroke="var(--right)" strokeWidth="2.2" />
+    // the NAP System pulse (napsystem.com assets/mark.svg), drawn in the text colour of the bar
+    <svg className="brand-mark" viewBox="0 0 36 32" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round">
+      <path d="M2 16h3c3 0 4-9 6-9s3 19 6 19S20 3 23 3s3 13 6 13h5" />
     </svg>
   );
 }
