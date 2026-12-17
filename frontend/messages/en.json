@@ -420,6 +420,8 @@
   "about": "Product and versions",
   "methods_more": "Method and limits",
   "copyright": "© {year} NAP Store",
+  "nap_site": "NAP Station and the platform",
+  "nap_catalog": "Services and programs",
   "currency": "Price currency"
  },
  "coverage": {

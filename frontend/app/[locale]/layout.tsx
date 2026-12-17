@@ -61,6 +61,9 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                   <li><Link href={`/${locale}/legal/terms`}>{t("legal.terms")}</Link></li>
                   <li><Link href={`/${locale}/legal/privacy`}>{t("legal.privacy")}</Link></li>
                   <li><Link href={`/${locale}/about`}>{t("footer.about")}</Link></li></ul></div>
+                <div><h2>NAP System</h2><ul>
+                  <li><a href={`https://napsystem.com/`}>{t("footer.nap_site")}</a></li>
+                  <li><a href={`https://napsystem.com/catalog`}>{t("footer.nap_catalog")}</a></li></ul></div>
               </nav>
               <div className="foot-base">
                 <span>{t("footer.copyright", { year: new Date().getFullYear() })}</span>

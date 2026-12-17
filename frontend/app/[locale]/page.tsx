@@ -22,23 +22,23 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <p className="lead">{t("home.lead_short")}</p>
         <div className="row">
           <Link className="btn" href={`/${locale}/apps`}>{t("home.cta_apps_short")}</Link>
-          <Link className="btn ghost" href={`/${locale}/devices`}>{t("home.cta_devices")}</Link>
+          <Link className="more-link" href={`/${locale}/devices`}>{t("home.cta_devices")}</Link>
         </div>
         <div className="hero-art" aria-hidden="true"><HeroWaves /></div>
         <p className="hero-note">{t("home.art_note")}</p>
       </section>
       <section className="section">
-        <div className="spread"><h2>{t("home.apps")}</h2><Link href={`/${locale}/apps`}>{t("common.all")}</Link></div>
+        <div className="spread"><h2>{t("home.apps")}</h2><Link className="more-link" href={`/${locale}/apps`}>{t("common.all")}</Link></div>
         {apps.ok ? (
           <div className="grid">{((tones) => apps.data.items.map((a: any, i: number) => <AppCard key={a.id} a={a} locale={locale} t={t} tone={tones[i]} />))(spreadTones(apps.data.items.map((a: any) => a.cover_hue)))}</div>
         ) : <ServerError t={t} locale={locale} status={apps.status} />}
       </section>
       <section className="section">
-        <div className="spread"><h2>{t("home.kits")}</h2><Link href={`/${locale}/kits`}>{t("common.all")}</Link></div>
+        <div className="spread"><h2>{t("home.kits")}</h2><Link className="more-link" href={`/${locale}/kits`}>{t("common.all")}</Link></div>
         {kits.ok && <div className="grid">{kits.data.items.map((p: any) => <ProductCard key={p.id} p={p} locale={locale} t={t} />)}</div>}
       </section>
       <section className="section">
-        <div className="spread"><h2>{t("home.devices")}</h2><Link href={`/${locale}/devices`}>{t("common.all")}</Link></div>
+        <div className="spread"><h2>{t("home.devices")}</h2><Link className="more-link" href={`/${locale}/devices`}>{t("common.all")}</Link></div>
         {devices.ok && <div className="grid">{devices.data.items.map((p: any) => <ProductCard key={p.id} p={p} locale={locale} t={t} />)}</div>}
       </section>
     </>
